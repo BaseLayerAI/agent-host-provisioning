@@ -1,0 +1,15 @@
+# Secrets
+.env
+.env.*
+!.env.example
+.ssh-keys/
+*.pem
+id_ed25519*
+id_rsa*
+
+# Local state / logs
+*.log
+logs/
+
+# OS
+.DS_Store

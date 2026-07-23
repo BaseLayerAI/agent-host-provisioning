@@ -1,0 +1,28 @@
+{
+  "agents": {
+    "defaults": {
+      "model": { "primary": "azure-openai/gpt-5.2-chat" }
+    }
+  },
+  "models": {
+    "mode": "merge",
+    "providers": {
+      "azure-openai": {
+        "baseUrl": "https://YOUR-RESOURCE.openai.azure.com/openai/v1",
+        "apiKey": "${AZURE_OPENAI_API_KEY}",
+        "api": "openai-completions",
+        "models": [
+          {
+            "id": "gpt-5.2-chat",
+            "name": "GPT-5.2 Chat (Azure)",
+            "reasoning": false,
+            "input": ["text"],
+            "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 },
+            "contextWindow": 128000,
+            "maxTokens": 8192
+          }
+        ]
+      }
+    }
+  }
+}
